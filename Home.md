@@ -1,10 +1,10 @@
 # Welcome to the RNAseqPipe wiki!
-[RNAseqPipe](https://github.com/likelet/RNAseqPipe) (RNAseq Pipeline) aims at data exploration of circRNAs. It begins with the raw sequencing data and then following a step of quality control. We recommend our users to use the paired-end sequences and the sequencing depth should be more than 10M. The length of the reads should be longer than 50bp 
+[RNAseqPipe](https://github.com/likelet/RNAseqPipe) (RNAseq Pipeline) aims at data exploration of RNAseq data set. It begins with the raw sequencing data and then following a step of quality control. We recommend our users to use the Illumina generated paired-end/singled-end sequences and the sequencing depth should be more than 10M. The length of the reads should be longer than 50bp 
 
 More information can be found in The RNAseqPipe workflow page, or in the project GitHub wiki.
 Please be sure that you have all dependencies software or tools preinstalled in your system. Otherwise, we recommended that users employ docker or singularity containers to run the pipe. 
 
-This wiki includes several tutorials, plz following the step by step tutorial to run RNAseqPipe in your local server or cluster. This tutorial explain how to set the parameters in the `nextflow.config` file, and describe the files that will be produced in output, while at this page you can know more about How to read the logs. 
+This wiki includes several tutorials, plz following the step by step tutorial to run RNAseqPipe in your local server or cluster. This tutorial explains how to set the parameters in the `nextflow.config` file, and describe the files that will be produced in output, while at this page you can know more about How to read the logs. 
 
 
 ### Pipeline Steps
